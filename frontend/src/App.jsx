@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api/tasks";
+const API = "https://lavzzzzz.onrender.com/api/tasks";
 
 function App() {
   const [task, setTask] = useState("");
